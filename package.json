@@ -1,0 +1,16 @@
+{
+  "name": "honey-bakery-2",
+  "version": "1.0.0",
+  "description": "Honey Bakery - семейная пекарня в Миассе: авторские торты, свадебные торты, десерты, подарочные боксы и кофе с собой",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "keywords": ["bakery", "cakes", "desserts"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.4.0"
+  }
+}
